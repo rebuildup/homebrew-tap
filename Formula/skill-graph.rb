@@ -4,27 +4,27 @@
 class SkillGraph < Formula
   desc "Agent Skills discovery and recommendation CLI with runtime hooks"
   homepage "https://github.com/rebuildup/skill-graph"
-  version "0.6.0"
+  version "1.0.0"
 
   on_macos do
     on_intel do
       url "https://github.com/rebuildup/skill-graph/releases/download/v#{version}/skill-graph-x86_64-apple-darwin.tar.gz"
-      sha256 "fa8d326a2d544873f182571e1a0d306d2457f6dedb824d895743e138798b4e2a"
+      sha256 "c371f2026672c3380f75722225653b62112cdf7ae248ffa53863206fc4ff7"
     end
     on_arm do
       url "https://github.com/rebuildup/skill-graph/releases/download/v#{version}/skill-graph-aarch64-apple-darwin.tar.gz"
-      sha256 "0bfe893902473dbad78b6ef0cff86d552959e40fcdd9846bbfef312001625730"
+      sha256 "87f371a39332cbceb5f2ce0cbdd6ccdf0c48991125088c604b3640293d5cd47a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/rebuildup/skill-graph/releases/download/v#{version}/skill-graph-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "87a6cff463fde52b26068d0b2a839bfeccf80372981a6512e2841ff1e35fe07f"
+      sha256 "d0b1c067bd6451784b701da1a59435315d0b9c4e19742a9bd1cf94958a6d9aa3"
     end
     on_arm do
       url "https://github.com/rebuildup/skill-graph/releases/download/v#{version}/skill-graph-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7f355a1195c08addb013305b4552d2816e33f087aa2bd440d78631f23a250baf"
+      sha256 "3488c52b332913666575c3ce94f8cf9ac7b4544fd02fb8712d108de0928c7a02"
     end
   end
 
